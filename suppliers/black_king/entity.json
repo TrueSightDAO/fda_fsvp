@@ -62,7 +62,8 @@
     "importer_of_record": "TrueTech Inc",
     "registration_status": "VALID",
     "registration_created": "2024-09-07",
-    "registration_expiration": "2026-12-31",
+    "registration_renewed": "2026-12-28",
+    "registration_expiration": "2028-12-31",
     "written_assurance_on_file": true,
     "supplier_evaluation_on_file": true
   },
@@ -133,6 +134,7 @@
     "20261007_fda_product_codes_cacao_9_articles.pdf",
     "cnpj.pdf",
     "duns_number.pdf",
-    "fda.pdf"
+    "fda.pdf",
+    "20261228_fda_registration_black_king.pdf"
   ]
 }

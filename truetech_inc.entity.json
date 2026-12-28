@@ -19,7 +19,8 @@
   "fda_status": {
     "registration_status": "VALID",
     "registration_created": "2023-10-09",
-    "registration_expiration": "2026-12-31"
+    "registration_renewed": "2026-12-28",
+    "registration_expiration": "2028-12-31"
   },
   "addresses": {
     "registered_mailing_delaware": "8 The Green, Ste A, Dover, DE 19901",
@@ -87,6 +88,7 @@
     "20250101_fda_registration.pdf",
     "CBP 5106 form  - IMPORTER IDENTITY .pdf",
     "truetech_inc DUNS number.jpeg",
-    "truetech_inc EIN number.pdf"
+    "truetech_inc EIN number.pdf",
+    "20261228_fda_registration_truetech_inc.pdf"
   ]
 }
