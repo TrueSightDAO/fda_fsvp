@@ -82,7 +82,8 @@
         "importer_of_record": "TrueTech Inc",
         "registration_status": "VALID",
         "registration_created": "2024-06-28",
-        "registration_expiration": "2026-12-31",
+        "registration_renewed": "2026-12-28",
+        "registration_expiration": "2028-12-31",
         "written_assurance_on_file": true,
         "supplier_evaluation_on_file": true
     },
@@ -109,6 +110,7 @@
         "20260909_CEPOTX_site_visit_to_cacau_na_veia_farm.pdf",
         "site_codes.md — 2026-09-05 producer rosters & site-code registry (video capture, status: reported)",
         "20261002_CEPOTX_usda_nop_organic_certificate.pdf",
-        "fda.pdf"
+        "fda.pdf",
+        "20261228_fda_registration_cepotx.pdf"
     ]
 }
