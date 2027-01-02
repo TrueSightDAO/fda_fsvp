@@ -1,0 +1,54 @@
+{
+  "compiled_at": "2027-01-02",
+  "compiled_by": "Claude Code (from the FDA Food Facility Registration record)",
+  "schema_version": "1.0",
+  "purpose": "Machine-readable entity profile for future LLM/agent access. Derived index of the committed PDF records in this folder.",
+  "excluded_for_privacy": "FDA registration PINs and any personal CPF are intentionally omitted from this public repo (the PIN is redacted in the registration PDF).",
+  "entity_type": "us_domestic_facility",
+  "legal_name": "ALBRECHT & DILL USA INC.",
+  "trade_name": "ALBRECHT & DILL USA",
+  "legal_form": "Incorporated (Inc.)",
+  "country": "United States",
+  "identifiers": {
+    "fda_ffr_number": "12047108288"
+  },
+  "address": {
+    "street": "802 S. Maple Ave",
+    "city": "Glen Rock",
+    "state": "NJ",
+    "postal_code": "07452",
+    "country": "United States"
+  },
+  "contacts": [
+    {
+      "name": "Dirk Beyersdorff",
+      "role": "Owner, operator, or agent-in-charge (FDA registration Section 10)",
+      "email": "dbeyersdorff@albrecht-dill-usa.com",
+      "phone": "+1 201 466 2465"
+    }
+  ],
+  "products_supplied": [
+    "chocolate and cocoa products (FDA general product category 8)"
+  ],
+  "source_farms": [],
+  "certifications": [],
+  "fda_fsvp": {
+    "facility_location": "domestic",
+    "fsvp_applicable": false,
+    "fsvp_note": "US domestic facility: FSVP (21 CFR 1 Subpart L) covers foreign suppliers, so no FSVP verification is required for this entity. Kept here as part of the TrueTech network record.",
+    "registration_status": "VALID",
+    "registration_status_reason": "Initial registration",
+    "registration_created": "2026-12-31",
+    "registration_last_updated": "2027-01-02",
+    "registration_expiration": "2028-12-31",
+    "food_for_human_consumption": true,
+    "food_for_animal_consumption": false,
+    "submitted_by": "Zhiwen Teh (TrueTech Inc), authorized by the owner/operator/agent-in-charge",
+    "written_assurance_on_file": false,
+    "supplier_evaluation_on_file": false
+  },
+  "notes": "Registered with FDA on 2026-12-31 through the TrueTech Inc FURLS account; updated 2027-01-02.",
+  "source_documents": [
+    "20261231_fda_registration_albrecht_dill_usa.pdf"
+  ]
+}
