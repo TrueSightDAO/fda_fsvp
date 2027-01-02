@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "compiled_at": "2026-05-26",
-  "last_updated": "2026-10-14",
+  "last_updated": "2027-01-02",
   "compiled_by": "Claude Code (agentic_ai_context per-partner JSON exercise)",
   "title": "TrueTech Inc / Agroverse FSVP entity index",
   "description": "Single entry point for LLMs/agents. Points to every machine-readable entity profile in this repository — the trading company (TrueSight DAO LLC, Próspera ZEDE; truesight_dao_llc_prospera.entity.json), the US FSVP + CBP importer of record (TrueTech Inc; truetech_inc.entity.json), and the FSVP suppliers (suppliers/<name>/entity.json). Each target file holds legal name, identifiers, address, products, FSVP status, contacts, and a source-document index.",
@@ -179,13 +179,28 @@
       },
       "fda_fsvp_status": "VALID",
       "path": "suppliers/mu_gelato/entity.json"
+    },
+    {
+      "trade_name": "ALBRECHT & DILL USA",
+      "legal_name": "ALBRECHT & DILL USA INC.",
+      "entity_type": "us_domestic_facility",
+      "country": "United States",
+      "location": "Glen Rock, NJ, United States",
+      "products_supplied": [
+        "chocolate and cocoa products (FDA general product category 8)"
+      ],
+      "identifiers": {
+        "fda_ffr_number": "12047108288"
+      },
+      "fda_fsvp_status": "VALID",
+      "path": "suppliers/albrecht_dill_usa/entity.json"
     }
   ],
   "counts": {
     "trading_companies_total": 1,
     "importer_of_record_total": 1,
-    "suppliers_total": 8,
+    "suppliers_total": 9,
     "brazil": 7,
-    "other": 1
+    "other": 2
   }
 }
