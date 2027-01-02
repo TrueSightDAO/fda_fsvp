@@ -4,7 +4,8 @@
   "schema_version": "1.0",
   "purpose": "Machine-readable entity profile for future LLM/agent access. Derived index of the committed PDF records in this folder.",
   "excluded_for_privacy": "FDA registration PINs and any personal CPF are intentionally omitted from this public repo (the PIN is redacted in the registration PDF).",
-  "entity_type": "us_domestic_facility",
+  "entity_type": "us_buyer",
+  "role_in_network": "US buyer of Coopercabruca cacao; named as the US consignee/ultimate purchaser when TrueTech Inc files FDA prior notice for Coopercabruca shipments.",
   "legal_name": "ALBRECHT & DILL USA INC.",
   "trade_name": "ALBRECHT & DILL USA",
   "legal_form": "Incorporated (Inc.)",
@@ -27,15 +28,22 @@
       "phone": "+1 201 466 2465"
     }
   ],
-  "products_supplied": [
+  "products_purchased": [
+    "cacao (from Coopercabruca)"
+  ],
+  "fda_registered_product_categories": [
     "chocolate and cocoa products (FDA general product category 8)"
   ],
+  "related_entities": [
+    "suppliers/coopercabruca/entity.json"
+  ],
+  "products_supplied": [],
   "source_farms": [],
   "certifications": [],
   "fda_fsvp": {
     "facility_location": "domestic",
     "fsvp_applicable": false,
-    "fsvp_note": "US domestic facility: FSVP (21 CFR 1 Subpart L) covers foreign suppliers, so no FSVP verification is required for this entity. Kept here as part of the TrueTech network record.",
+    "fsvp_note": "US domestic buyer: FSVP (21 CFR 1 Subpart L) covers foreign suppliers, so no FSVP verification is required for this entity. Its FDA registration is needed when TrueTech files prior notice for Coopercabruca shipments to it.",
     "registration_status": "VALID",
     "registration_status_reason": "Initial registration",
     "registration_created": "2026-12-31",
@@ -47,7 +55,7 @@
     "written_assurance_on_file": false,
     "supplier_evaluation_on_file": false
   },
-  "notes": "Registered with FDA on 2026-12-31 through the TrueTech Inc FURLS account; updated 2027-01-02.",
+  "notes": "Registered with FDA on 2026-12-31 through the TrueTech Inc FURLS account (updated 2027-01-02) so it can be named on FDA prior notice for Coopercabruca shipments. Coopercabruca has been informed.",
   "source_documents": [
     "20261231_fda_registration_albrecht_dill_usa.pdf"
   ]
